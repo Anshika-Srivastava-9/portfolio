@@ -1,7 +1,7 @@
 # Anshika Srivastava | Portfolio
 
 Personal portfolio website built with plain HTML, CSS and JavaScript. No build step or dependencies.
-
+🌐 **Live Portfolio:** https://portfolio-bay-ten-86.vercel.app
 ## Structure
 ```
 index.html                            # the whole site (HTML, CSS, JS)
