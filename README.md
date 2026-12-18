@@ -1,44 +1,20 @@
-# Anshika Srivastava — Portfolio
+# Anshika Srivastava | Portfolio
 
-A personal portfolio website showcasing my projects, certifications, achievements, and journey as a Computer Science Engineering student.
+Personal portfolio website built with plain HTML, CSS and JavaScript. No build step or dependencies.
 
-🔗 **Live Site:** [portfolio-bay-ten-86.vercel.app](https://portfolio-bay-ten-86.vercel.app/)  
-📦 **Repository:** [github.com/Anshika-Srivastava-9/portfolio](https://github.com/Anshika-Srivastava-9/portfolio)
+## Structure
+```
+index.html                            # the whole site (HTML, CSS, JS)
+assets/profile.jpg                    # profile photo
+assets/Anshika_Srivastava_Resume.pdf  # downloadable resume
+```
 
----
+## Run locally
+Open `index.html` in a browser, or run `python3 -m http.server 8000` in this folder.
 
-## ✨ Features
+## Deploy with GitHub Pages
+Repo Settings > Pages > Deploy from a branch > `main` / root.
 
-- Clean and responsive portfolio design
-- Hero section with a short introduction
-- About Me section
-- Projects section with GitHub repository links
-- Skills and technologies section
-- Certifications and achievements
-- Resume section
-- Direct links to GitHub and LinkedIn
-- Responsive layout for different screen sizes
-- Deployed and hosted using Vercel
-
----
-
-## 🛠️ Tech Stack
-
-| **Category** | **Technologies** |
-| ------------ | ---------------- |
-| Structure | HTML5 |
-| Styling | CSS3 |
-| Functionality | JavaScript |
-| Version Control | Git, GitHub |
-| Deployment | Vercel |
-
----
-
-## 📂 Project Structure
-
-```text
-portfolio/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
+## Customise
+- Replace the GitHub profile URLs in the project cards with each repo's URL.
+- Replace the files in `assets/` keeping the same names.
